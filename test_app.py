@@ -8,7 +8,7 @@ def test_add_negative():
     assert add(-2, 3) == 1
 
 def test_safe_divide():
-    assert safe_divide(10, 2) == 5,
+    assert safe_divide(10, 2) == 5
 
 def test_divide_by_zero():
     with pytest.raises(ValueError, match="must not be zero"):
